@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DWS">
+
+<listeners>
+	<listener class-name="com.DemoWebShop.utilities.ListenerImplementation"></listener>
+</listeners>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.demoWebShop.Login.LoginTest"/>
+      <class name="com_demowebshop_register.RegisterTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- DWS -->

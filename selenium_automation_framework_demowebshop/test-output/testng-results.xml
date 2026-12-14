@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Default test Test execution started]]>
+    </line>
+    <line>
+      <![CDATA[testMethod Test started]]>
+    </line>
+    <line>
+      <![CDATA[testMethod Test passed]]>
+    </line>
+    <line>
+      <![CDATA[registerAsMultipleNewUser Test started]]>
+    </line>
+    <line>
+      <![CDATA[registerAsMultipleNewUser Test passed]]>
+    </line>
+    <line>
+      <![CDATA[registerAsMultipleNewUser Test started]]>
+    </line>
+    <line>
+      <![CDATA[registerAsMultipleNewUser Test passed]]>
+    </line>
+    <line>
+      <![CDATA[registerAsMultipleNewUser Test started]]>
+    </line>
+    <line>
+      <![CDATA[registerAsMultipleNewUser Test passed]]>
+    </line>
+    <line>
+      <![CDATA[registerAsNewUser Test started]]>
+    </line>
+    <line>
+      <![CDATA[registerAsNewUser Test passed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-12-11T10:16:34 IST" name="Default suite" finished-at="2026-12-11T10:17:19 IST" duration-ms="44691">
+    <groups>
+      <group name="Regression">
+        <method signature="RegisterTest.registerAsNewUser()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" name="registerAsNewUser" class="com_demowebshop_register.RegisterTest"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="RegisterTest.registerAsNewUser()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" name="registerAsNewUser" class="com_demowebshop_register.RegisterTest"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2026-12-11T10:16:34 IST" name="Default test" finished-at="2026-12-11T10:17:19 IST" duration-ms="44691">
+      <class name="com_demowebshop_register.RegisterTest">
+        <test-method is-config="true" signature="cofigBeforeSuite()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:34 IST" name="cofigBeforeSuite" finished-at="2026-12-11T10:16:34 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeSuite -->
+        <test-method is-config="true" signature="cofigBeforeTest()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:34 IST" name="cofigBeforeTest" finished-at="2026-12-11T10:16:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeTest -->
+        <test-method is-config="true" signature="cofigBeforeClass()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:34 IST" name="cofigBeforeClass" finished-at="2026-12-11T10:16:34 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeClass -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:34 IST" name="cofigBeforeMethod" finished-at="2026-12-11T10:16:42 IST" duration-ms="7542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="testMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:42 IST" name="testMethod" finished-at="2026-12-11T10:16:42 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[testMethod Test started]]>
+            </line>
+            <line>
+              <![CDATA[testMethod Test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:42 IST" name="cofigAfterMethod" finished-at="2026-12-11T10:16:42 IST" duration-ms="354" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:43 IST" name="cofigBeforeMethod" finished-at="2026-12-11T10:16:49 IST" duration-ms="5868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="registerAsMultipleNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:49 IST" name="registerAsMultipleNewUser" data-provider="RegistrationData" finished-at="2026-12-11T10:16:52 IST" duration-ms="2976" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Saurabh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Indore ]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[saurabh1]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[sa@1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[registerAsMultipleNewUser Test started]]>
+            </line>
+            <line>
+              <![CDATA[registerAsMultipleNewUser Test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerAsMultipleNewUser -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:52 IST" name="cofigAfterMethod" finished-at="2026-12-11T10:16:52 IST" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:52 IST" name="cofigBeforeMethod" finished-at="2026-12-11T10:16:58 IST" duration-ms="6305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="registerAsMultipleNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:16:58 IST" name="registerAsMultipleNewUser" data-provider="RegistrationData" finished-at="2026-12-11T10:17:01 IST" duration-ms="2988" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[female]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Asmita]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Ingole]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[asmita12]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[as@1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[registerAsMultipleNewUser Test started]]>
+            </line>
+            <line>
+              <![CDATA[registerAsMultipleNewUser Test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerAsMultipleNewUser -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:01 IST" name="cofigAfterMethod" finished-at="2026-12-11T10:17:02 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:02 IST" name="cofigBeforeMethod" finished-at="2026-12-11T10:17:07 IST" duration-ms="5525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="registerAsMultipleNewUser(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:07 IST" name="registerAsMultipleNewUser" data-provider="RegistrationData" finished-at="2026-12-11T10:17:10 IST" duration-ms="2985" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pranav]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Chikhale]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[pranav123]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[pr@1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[registerAsMultipleNewUser Test started]]>
+            </line>
+            <line>
+              <![CDATA[registerAsMultipleNewUser Test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerAsMultipleNewUser -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:10 IST" name="cofigAfterMethod" finished-at="2026-12-11T10:17:11 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigBeforeMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:11 IST" name="cofigBeforeMethod" finished-at="2026-12-11T10:17:15 IST" duration-ms="4320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigBeforeMethod -->
+        <test-method signature="registerAsNewUser()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:15 IST" name="registerAsNewUser" finished-at="2026-12-11T10:17:18 IST" duration-ms="3257" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[registerAsNewUser Test started]]>
+            </line>
+            <line>
+              <![CDATA[registerAsNewUser Test passed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerAsNewUser -->
+        <test-method is-config="true" signature="cofigAfterMethod()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:18 IST" name="cofigAfterMethod" finished-at="2026-12-11T10:17:19 IST" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterMethod -->
+        <test-method is-config="true" signature="cofigAfterClass()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:19 IST" name="cofigAfterClass" finished-at="2026-12-11T10:17:19 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterClass -->
+        <test-method is-config="true" signature="cofigAfterTest()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:19 IST" name="cofigAfterTest" finished-at="2026-12-11T10:17:19 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterTest -->
+        <test-method is-config="true" signature="cofigAfterSuite()[pri:0, instance:com_demowebshop_register.RegisterTest@4e08711f]" started-at="2026-12-11T10:17:19 IST" name="cofigAfterSuite" finished-at="2026-12-11T10:17:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofigAfterSuite -->
+      </class> <!-- com_demowebshop_register.RegisterTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
